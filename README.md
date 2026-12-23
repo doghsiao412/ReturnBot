@@ -16,7 +16,7 @@
 
 1. 前往 [最新版本](https://github.com/doghsiao412/ReturnBot/releases/latest) 下載 DMG。
 2. 開啟 DMG，將 `ReturnBot.app` 拖入「應用程式」，已有同名 App 時選擇取代。
-3. 第一次啟動若 macOS 阻擋 App，請依「系統設定 → 隱私權與安全性」提示允許開啟。
+3. 第一次啟動時，若 macOS 詢問是否打開從網路下載的 App，請按「打開」。
 4. 若 macOS 詢問輸出資料夾存取權，允許 ReturnBot 儲存文件即可，不需 Excel 自動化授權。
 5. 使用鋰電池條碼時，需安裝 ConnectCode39 字體。v4.1.4 起 App 已內附字型，未安裝時會提示開啟「字體簿」安裝；舊版可另行[下載字型](https://github.com/doghsiao412/ReturnBot/releases/latest/download/ConnectCode39.ttf)。
 
